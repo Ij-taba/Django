@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{% block title %}My Site{% endblock %}</title>
+ 
+  
+  <style>
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Georgia, "Times New Roman", serif;
+      line-height: 1.7;
+      color: #1f2a37;
+      background: #f7f9fb;
+    }
+
+    header {
+      background: #1d4e5f;
+      color: #fff;
+      padding: 1rem 1.5rem;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 0.5rem;
+    }
+    header h1 { font-size: 1.25rem; }
+    nav a {
+      color: #fff;
+      margin-left: 1.25rem;
+      text-decoration: none;
+    }
+    nav a:hover, nav a:focus-visible { text-decoration: underline; }
+
+    .hero {
+      text-align: center;
+      padding: 5rem 1.5rem;
+      background: #e3eef2;
+    }
+    .hero h2 { font-size: 2.5rem; margin-bottom: 0.75rem; }
+    .hero p { max-width: 36rem; margin: 0 auto 1.5rem; }
+    .button {
+      display: inline-block;
+      background: #d9822b;
+      color: #fff;
+      padding: 0.75rem 1.5rem;
+      border-radius: 6px;
+      text-decoration: none;
+    }
+    .button:hover { background: #bf6f1f; }
+
+    main { max-width: 60rem; margin: 0 auto; padding: 3rem 1.5rem; }
+    .features {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(14rem, 1fr));
+      gap: 1.5rem;
+    }
+    .features div {
+      background: #fff;
+      padding: 1.5rem;
+      border: 1px solid #d5dde3;
+      border-radius: 8px;
+    }
+    .features h3 { margin-bottom: 0.5rem; }
+
+    footer {
+      text-align: center;
+      padding: 1.5rem;
+      background: #1d4e5f;
+      color: #fff;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    
+    <h1>My Site</h1>
+    <nav>
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </header>
+
+  <section class="hero">
+    <h2>Welcome to my page</h2>
+    <p>A clean, simple starting point you can edit with your own words and colors.</p>
+    <a class="button" href="#contact">Get in touch</a>
+  </section>
+
+  <main>
+    {% block content %}{% endblock %}
+    <section id="services" class="features">
+      <div>
+        <h3>Fast</h3>
+        <p>Plain HTML and CSS, so it loads instantly.</p>
+      </div>
+      <div>
+        <h3>Responsive</h3>
+        <p>The layout adjusts to phones, tablets, and desktops.</p>
+      </div>
+      <div>
+        <h3>Easy to edit</h3>
+        <p>Change the text and colors in one file.</p>
+      </div>
+    </section>
+  </main>
+
+  <footer id="contact">
+    <p>Contact: hello@example.com</p>
+  </footer>
+
+</body>
+</html>
