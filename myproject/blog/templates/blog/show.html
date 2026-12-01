@@ -3,6 +3,6 @@
 {% block title %}{{ title }}{% endblock %}
 
 {% block content %}
-  <h1>blog</h1>
-  <p>{{ content }}</p>
+  <h1>blog {{ context.user.0 }}</h1>
+  <p>Age: {{ context.age }}</p>
 {% endblock %}

@@ -12,4 +12,8 @@ def get_product_name(request, product_name):
 def get_details(request, **kwargs):
     return HttpResponse(f"This is the product page for product with ID: {kwargs.get('product_id')} and name: {kwargs.get('product_name')}")
 def get_page(request):
-    return render(request, 'blog/show.html', {'title': 'My Page', 'content': 'This is my page content.'})
+    content={
+        "user":["Ijtaba","Ali"],
+        "age": 25
+    }
+    return render(request, 'blog/show.html', {'title': 'My Page', 'content': 'This is my page content.', 'context': content})
